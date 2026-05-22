@@ -1,0 +1,23 @@
+[project]
+name = "city-official-workflow"
+version = "0.1.0"
+description = "Municipal official biography workflow for episode-long Excel output"
+requires-python = ">=3.11"
+dependencies = [
+    "json-repair>=0.58.7",
+    "openai>=1.0.0",
+    "openpyxl>=3.1.0",
+    "pandas>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/fushiqian/city-official-bio-pipeline.git"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+addopts = "-p no:cacheprovider"
